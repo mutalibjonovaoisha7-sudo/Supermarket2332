@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GLOBAL MART — xalqaro supermarket.">
+  <title>GLOBAL MART | Your World. Your Market.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">
+    <span>🌍 GLOBAL MART — Dunyoning eng yaxshi mahsulotlari bir joyda!</span>
+    <span>📞 +998 93 902 04 44</span>
+  </div>
+
+  <header class="header">
+    <a class="logo" href="#home">GLOBAL<span>MART</span><small>YOUR WORLD. YOUR MARKET.</small></a>
+    <div class="search-box">
+      <input id="searchInput" type="search" placeholder="Mahsulot qidirish...">
+      <button id="searchBtn" aria-label="Qidirish">⌕</button>
+    </div>
+    <div class="header-actions">
+      <button id="favoritesBtn">♡ <span>Sevimlilar</span></button>
+      <button id="cartBtn">🛒 <span>Savatcha</span> <b id="cartCount">0</b></button>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <a href="#home">Bosh sahifa</a>
+    <a href="#categories">Kategoriyalar</a>
+    <a href="#products">Mahsulotlar</a>
+    <a href="#deals">Chegirmalar</a>
+    <a href="#brands">Brendlar</a>
+    <a href="#about">Biz haqimizda</a>
+    <a href="#contact">Aloqa</a>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">WORLDWIDE SHOPPING EXPERIENCE</span>
+        <h1>Dunyo mahsulotlari<br><span>bir manzilda!</span></h1>
+        <p>Sevimli brendlaringiz, kundalik xaridlaringiz va eng yaxshi takliflar — barchasi GLOBAL MART'da.</p>
+        <a class="primary-btn" href="#products">Xarid qilish <span>→</span></a>
+        <div class="hero-stats">
+          <div><strong>100+</strong><small>Mahsulot</small></div>
+          <div><strong>15+</strong><small>Kategoriya</small></div>
+          <div><strong>50+</strong><small>Brend</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-circle"></div>
+        <div class="hero-emoji">🛍️</div>
+        <div class="floating-card card-one">✨ Super takliflar</div>
+        <div class="floating-card card-two">🌎 Global tanlov</div>
+        <div class="floating-card card-three">🎁 Maxsus chegirmalar</div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div>🚚 <span><b>Qulay yetkazib berish</b><small>Buyurtmangizni oson qabul qiling</small></span></div>
+      <div>💳 <span><b>Qulay to‘lov</b><small>Oson xarid qilish imkoniyati</small></span></div>
+      <div>🏷️ <span><b>Maxsus chegirmalar</b><small>Har kuni yangi takliflar</small></span></div>
+      <div>⭐ <span><b>Sifatli mahsulotlar</b><small>Mashhur brendlar tanlovi</small></span></div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-heading">
+        <div><span class="eyebrow">EXPLORE OUR STORE</span><h2>Kategoriyalar</h2></div>
+        <a href="#products">Barchasini ko‘rish →</a>
+      </div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+
+    <section class="promo-banner" id="deals">
+      <div>
+        <span class="eyebrow">LIMITED TIME OFFER</span>
+        <h2>Haftaning eng yaxshi<br>takliflari!</h2>
+        <p>Tanlangan mahsulotlarga maxsus chegirmalar.</p>
+        <a href="#products" class="light-btn">Takliflarni ko‘rish →</a>
+      </div>
+      <div class="promo-art">🎁</div>
+      <div class="promo-label">SALE<br><strong>-30%</strong></div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="section-heading">
+        <div><span class="eyebrow">OUR COLLECTION</span><h2>Ommabop mahsulotlar</h2></div>
+        <div class="carousel-controls">
+          <button id="prevProduct" aria-label="Oldingi">←</button>
+          <button id="nextProduct" aria-label="Keyingi">→</button>
+        </div>
+      </div>
+      <div class="product-carousel" id="featuredProducts"></div>
+    </section>
+
+    <section class="section deal-section">
+      <div class="section-heading">
+        <div><span class="eyebrow">SPECIAL PRICES</span><h2>Chegirmadagi mahsulotlar</h2></div>
+      </div>
+      <div class="product-grid" id="discountProducts"></div>
+    </section>
+
+    <section class="brands-section" id="brands">
+      <div class="section-heading">
+        <div><span class="eyebrow">TRUSTED BRANDS</span><h2>Mashhur brendlar</h2></div>
+      </div>
+      <div class="brand-track">
+        <span>🥤 Coca-Cola</span><span>🧼 NIVEA</span><span>🍫 Nestlé</span>
+        <span>🧴 Dove</span><span>🍪 Oreo</span><span>☕ Nescafé</span>
+        <span>🧃 Pepsi</span><span>🪥 Colgate</span>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="about-card">
+        <div class="about-icon">🌍</div>
+        <div>
+          <span class="eyebrow">WELCOME TO GLOBAL MART</span>
+          <h2>Dunyo bo‘ylab xarid qilish imkoniyati!</h2>
+          <p>GLOBAL MART — turli mamlakatlarning mashhur mahsulotlarini bir joyga jamlagan zamonaviy supermarket konsepsiyasi. Biz qulay xarid, chiroyli interfeys va keng tanlovni qadrlaymiz.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <span class="eyebrow">STAY CONNECTED</span>
+      <h2>Yangiliklardan xabardor bo‘ling!</h2>
+      <p>Yangi mahsulotlar va maxsus takliflarni kuzatib boring.</p>
+      <form id="newsletterForm">
+        <input type="email" placeholder="Elektron pochtangiz" required>
+        <button type="submit">Obuna bo‘lish →</button>
+      </form>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-main">
+      <div>
+        <a class="logo footer-logo" href="#home">GLOBAL<span>MART</span><small>YOUR WORLD. YOUR MARKET.</small></a>
+        <p>Dunyo mahsulotlari — bitta manzilda.</p>
+      </div>
+      <div><h3>Bo‘limlar</h3><a href="#home">Bosh sahifa</a><a href="#products">Mahsulotlar</a><a href="#categories">Kategoriyalar</a></div>
+      <div><h3>Aloqa</h3><p>👤 Mutalibjonova Oisha</p><p>📞 +998 93 902 04 44</p><p>📍 O‘zbekiston</p></div>
+    </div>
+    <div class="copyright">© 2026 GLOBAL MART. Barcha huquqlar himoyalangan.</div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="side-panel" id="sidePanel">
+    <div class="panel-heading"><h2 id="panelTitle">Savatcha</h2><button id="closePanel">✕</button></div>
+    <div id="panelContent"></div>
+  </aside>
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
